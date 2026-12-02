@@ -8,5 +8,5 @@
     "doctor": "./bin/rea doctor --provider ghidra --json",
     "smoke": "./bin/smoke-test"
   },
-  "dependencies": { "rea-agents": "6.7.0" }
+  "dependencies": { "rea-agents": "7.0.0" }
 }
